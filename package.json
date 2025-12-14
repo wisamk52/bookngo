@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "dayjs": "^1.11.18",
+    "expo-location": "^19.0.7"
+  }
+}

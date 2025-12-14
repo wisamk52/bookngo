@@ -1,0 +1,46 @@
+{
+  "name": "bookngo-frontend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node scripts/start-expo.js",
+    "android": "npm run start -- --android",
+    "ios": "npm run start -- --ios",
+    "web": "npm run start -- --web",
+    "storybook-generate": "sb-rn-get-stories"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^14.1.0",
+    "@react-native-async-storage/async-storage": "2.1.2",
+    "@react-native-community/datetimepicker": "8.4.1",
+    "@react-native-picker/picker": "^2.11.1",
+    "@react-navigation/bottom-tabs": "^7.4.2",
+    "@react-navigation/native": "^7.1.14",
+    "@react-navigation/native-stack": "^7.2.0",
+    "axios": "^1.11.0",
+    "expo": "~53.0.23",
+    "expo-image-picker": "~16.1.4",
+    "expo-status-bar": "~2.2.3",
+    "react": "19.0.0",
+    "react-native": "0.79.5",
+    "react-native-gesture-handler": "~2.24.0",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-screens": "~4.11.1",
+    "react-native-vector-icons": "^10.3.0",
+    "socket.io-client": "^4.7.5"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@gorhom/bottom-sheet": "^5.2.6",
+    "@react-native-community/slider": "4.5.6",
+    "@storybook/addon-ondevice-actions": "^9.1.4",
+    "@storybook/addon-ondevice-controls": "^9.1.4",
+    "@storybook/react-native": "^9.1.4",
+    "babel-loader": "^8.4.1",
+    "react-dom": "^19.0.0",
+    "react-native-reanimated": "~3.17.4",
+    "react-native-svg": "15.11.2",
+    "storybook": "^9.1.10"
+  },
+  "private": true
+}
